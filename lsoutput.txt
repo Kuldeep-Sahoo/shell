@@ -1,0 +1,26 @@
+total 8
+drwxr-xr-x 1 kuldeep 197609 0 Mar 30 20:51 ./
+drwxr-xr-x 1 kuldeep 197609 0 Mar 30 20:35 ../
+-rw-r--r-- 1 kuldeep 197609 0 Mar 30 20:52 lsoutput.txt
+drwxr-xr-x 1 kuldeep 197609 0 Mar 30 20:40 test/
+total 9
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:51 ./
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:35 ../
+-rw-r--r-- 1 kuldeep 197609 206 Mar 30 20:52 lsoutput.txt
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:40 test/
+total 9
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:51 ./
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:35 ../
+-rw-r--r-- 1 kuldeep 197609 420 Mar 30 20:54 lsoutput.txt
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:40 test/
+total 9
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:51 ./
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:35 ../
+-rw-r--r-- 1 kuldeep 197609 634 Mar 30 20:54 lsoutput.txt
+drwxr-xr-x 1 kuldeep 197609   0 Mar 30 20:40 test/
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1897    1512    1897      26436  cons0     197609 20:55:06 /usr/bin/ps
+     1512       1    1512      12820  cons0     197609 20:35:54 /usr/bin/bash
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1908    1512    1908      26356  cons0     197609 20:55:12 /usr/bin/ps
+     1512       1    1512      12820  cons0     197609 20:35:54 /usr/bin/bash
